@@ -1,0 +1,5 @@
+[INFO ] 2026-05-13 07:25:05.912 [main] A - visiting website
+[INFO ] 2026-05-13 07:25:17.238 [main] A - finding dropdown
+[INFO ] 2026-05-13 07:25:17.380 [main] A - selecting option
+[INFO ] 2026-05-13 07:25:17.779 [main] A - deselecting
+[INFO ] 2026-05-13 07:25:20.896 [main] A - closing
